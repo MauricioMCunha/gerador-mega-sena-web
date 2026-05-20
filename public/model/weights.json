@@ -1,0 +1,8 @@
+{
+  "pattern": 0.4,
+  "quadrantFreq": 0.3,
+  "sumRange": 0.2,
+  "avoidExtremes": 0.05,
+  "symmetry": 0.03,
+  "expanded": 0.02
+}
